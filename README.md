@@ -16,7 +16,7 @@
 ### Sobre mim
 
 - Desenvolvo sistemas web full stack: APIs REST em **Java com Spring Boot**, aplicações em **PHP** e **Python** e interfaces em **JavaScript, Vue e React**.
-- Trabalho com **Customer Experience e SAC**, e uso essa vivência para criar sistemas que resolvem problemas reais de atendimento, dados e operação.
+- Trabalho com **Customer Experience (CX)**, e uso essa vivência para criar sistemas que resolvem problemas reais de atendimento, dados e operação.
 - Curso **Engenharia de Software** e sou técnico em Informática para Internet pela ETEC.
 - Fundei a **BIMA TECH**, por onde atendo projetos de sites, sistemas e design gráfico.
 
@@ -24,7 +24,7 @@
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| [**Radar CX**](https://github.com/bimadevfull/radar-cx) | Registra e analisa reclamações do SAC, com painel de indicadores, análise automática e relatório mensal em PDF | Java 21, Spring Boot, PostgreSQL, Vue 3, OpenPDF, JUnit |
+| [**Radar CX**](https://github.com/bimadevfull/radar-cx) | Registra e analisa reclamações de clientes, com painel de indicadores, análise automática e relatório mensal em PDF | Java 21, Spring Boot, PostgreSQL, Vue 3, OpenPDF, JUnit |
 | [**Agendamento de Recebimento**](https://github.com/bimadevfull/krill-agendamentos) | Agenda caminhões por faixa horária com controle de ocupação, login JWT e e-mail ao fornecedor ([vídeo](https://youtu.be/JRxxY-QmbSY)) | Spring Boot 3, Spring Security, MySQL, Vue 3, Docker |
 | [**FutStats**](https://github.com/bimadevfull/futstats) | Gerencia partidas de futebol com placar, estatísticas e classificação calculada automaticamente | PHP 8, SQLite |
 
